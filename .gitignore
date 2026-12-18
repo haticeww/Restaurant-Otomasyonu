@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Derleme çıktıları
+bin/
+obj/
+packages/
+*.pdb
+*.exe
+*.dll
+
+# Çalışma zamanında oluşturulan işlem günlüğü
+islem_log.txt
+*.log
+
+# Diğer geçici dosyalar
+*.tmp
+Thumbs.db
